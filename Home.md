@@ -44,19 +44,20 @@ The datasets are:
 
 Here is a detailed list of controls available: 
 #### for Data View (right)
-* Click main data plot - re-center the view on that timepoint/channel
-* Click on the grey timeline bar (bottom) - jump to that timepoint
+* `Click` main data plot - re-center the view on that timepoint/channel
+* `Click` on the grey timeline bar (bottom) - jump to that timepoint
 * `c` - Flip between colormap-mode and traces-mode
 * `Scroll up/down` - advance forward/backward in time
-* `Ctrl+Scroll up/down` - make the data view contain fewer/more channels of data
-* `Alt+Scroll up/down` - 
+* `Ctrl` + `Scroll up/down` - make the data view contain fewer/more channels of data
+* `Shift` + `Scroll up/down` - zoom in/out in time
+* `Alt` + `Scroll up/down` - change the data scaling. In colormap mode, this means the color scale. In traces mode, it means the height/y-axis scaling. 
 * `1`/`2`/`3`/`4` - In colormap mode, flip back and forth between raw/filtered/predicted/residual datasets. In traces mode, each number toggles one of these datasets. 
 
 
 #### for Probe View (middle)
-* Click - select channels to view that are nearest to where you click
-* Scroll up/down - zoom in/out on the probe view
-* Right click on a channel - 
+* `Click` - select channels to view that are nearest to where you click
+* `Scroll up/down` - zoom in/out on the probe view
+* `Right-click` on a channel - toggle whether this channel is enabled/disabled for analysis
 
 ***
 ### 4. Running kilosort
