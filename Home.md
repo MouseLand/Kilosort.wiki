@@ -30,16 +30,28 @@ After you select the file, Kilosort will try to load it using the default channe
 
 The Probe View (middle) shows the layout of your probe as specified in the channel map. Green/yellow channels are ones selected currently for viewing in the Data View. Blue/red channels are not currently visible in Data View. Yellow/Red channels are excluded from analysis, and do not appear in Data View. 
 
-The Data View shows the data from your file as kilosort will see it. If you can't see spikes, there's a problem! See troubleshooting. In colormap-mode, the Data View has an image showing channels (y-axis) by time (x-axis) voltage values. In this mode, only one of the available datasets (raw, filtered, prediction, residual) can be seen at a time. 
+The Data View shows the data from your file as kilosort will see it. If you can't see spikes, there's a problem! See troubleshooting. 
 
-In traces-mode, the Data View shows a set of traces for the selected channels, spaced out along the y-axis. 
+In colormap-mode, the Data View has an image showing channels (y-axis) by time (x-axis) voltage values. In this mode, only one of the available datasets (raw, filtered, prediction, residual) can be seen at a time. 
+
+In traces-mode, the Data View shows a set of traces for the selected channels, spaced out along the y-axis. In this mode, the different available datasets can be overlaid. 
+
+The datasets are:
+* Raw data: the data straight from your file 
+* Filtered: after preprocessing (whitening, common average referencing, temporal filtering) as specified in the options. 
+* Prediction: based on Kilosort's results, what does it think the 'true' data looked like. Ideally, it should be a de-noised version of the filtered data. 
+* Residual: the difference between Filtered and Prediction, i.e. anything Kilosort didn't get right. 
 
 Here is a detailed list of controls available: 
 #### for Data View (right)
 * Click main data plot - re-center the view on that timepoint/channel
 * Click on the grey timeline bar (bottom) - jump to that timepoint
-* Scroll up/down - advance forward/backward in time
-* Ctrl+Scroll up/down - make the data view contain fewer/more channels of data
+* `c` - Flip between colormap-mode and traces-mode
+* `Scroll up/down` - advance forward/backward in time
+* `Ctrl+Scroll up/down` - make the data view contain fewer/more channels of data
+* `Alt+Scroll up/down` - 
+* `1`/`2`/`3`/`4` - In colormap mode, flip back and forth between raw/filtered/predicted/residual datasets. In traces mode, each number toggles one of these datasets. 
+
 
 #### for Probe View (middle)
 * Click - select channels to view that are nearest to where you click
