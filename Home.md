@@ -9,3 +9,15 @@ The GUI is intended as a launcher for Kilosort, to help you run it on your data 
 ***
 
 ![](https://github.com/MouseLand/Kilosort2/blob/master/Docs/img/ksGUI.PNG)
+
+***
+
+### 1. Installation and running the GUI
+
+### 2. Loading a dataset
+
+### 3. Controls for viewing data
+
+### 4. Running kilosort
+
+### 5. Troubleshooting
