@@ -26,6 +26,7 @@ To get started, choose a dataset by clicking "select data file" in the upper lef
 After you select the file, Kilosort will try to load it using the default channel map and options. 
 
 You will probably need to set the Number of Channels and the Channel Map. If the channel map for your probe is not in the drop-down list, you have two options. First, you can make a channel map file by looking at `/configFiles/createChannelMapFile.m` and making a .mat file with your map in that way. Then you can select 'other' in the dropdown and choose it. Second, you can enter the information directly into the GUI by choosing 'new'. You will get a pop-up window that you can fill out. An example of a valid entry is in this screenshot: 
+
 <img src="https://github.com/MouseLand/Kilosort2/blob/master/Docs/img/ksNewChanMap.PNG" width="300">
 
 ***
