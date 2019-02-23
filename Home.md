@@ -76,6 +76,21 @@ Click "Run all" in the bottom left. Note that while it is running, the gui will 
 
 #### My data file is of type XX. Can I use it? 
 
+If you can load your data into a Matlab matrix size [nChannels x nTimepoints] and can convert it to int16 datatype, then you can write it to an appropriate file, like this:
+
+```matlab
+>> datI = int16(dat);
+>> whos datI 
+  Name        Size                  Bytes  Class    Attributes
+
+  datI      385x30000            23100000  int16              
+
+% This dataset is 385 channels by 30000 time samples.
+>> fid = fopen('D:\my\path\myNewFile.bin', 'w'); 
+>> fwrite(fid, datI, 'int16');
+>> fclose(fid);
+```
+
 #### One of the hotkeys isn't working in the gui. 
 Try clicking somewhere (returning the focus to the window) and try again. Or, be patient for it to finish computing something. If not that, close and re-open the gui. 
 
