@@ -23,7 +23,7 @@ Next, navigate to the kilosort directory and run 'kilosort':
 
 To get started, choose a dataset by clicking "select data file" in the upper left. The data file should be a raw binary file containing just the data matrix, size [nChannels x nTimepoints], with int16 datatype. For more on data files, see below. 
 
-After you select the file, Kilosort will try to load it using the default channel map and 
+After you select the file, Kilosort will try to load it using the default channel map and options. 
 
 ***
 ### 3. Viewing data
