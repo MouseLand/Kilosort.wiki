@@ -32,9 +32,9 @@ The Probe View (middle) shows the layout of your probe as specified in the chann
 
 The Data View shows the data from your file as kilosort will see it. If you can't see spikes, there's a problem! See troubleshooting. 
 
-In colormap-mode, the Data View has an image showing channels (y-axis) by time (x-axis) voltage values. In this mode, only one of the available datasets (raw, filtered, prediction, residual) can be seen at a time. 
+In colormap-mode, the Data View has an image showing channels (y-axis) by time (x-axis) voltage values. In this mode, only one of the available datasets (raw, filtered, prediction, residual) can be seen at a time. Channels not selected for analysis (yellow on Probe View) are not displayed.
 
-In traces-mode, the Data View shows a set of traces for the selected channels, spaced out along the y-axis. In this mode, the different available datasets can be overlaid. 
+In traces-mode, the Data View shows a set of traces for the selected channels, spaced out along the y-axis. In this mode, the different available datasets can be overlaid. Channels not selected for analysis (yellow on Probe View) are shown in light grey. 
 
 The datasets are:
 * Raw data: the data straight from your file 
@@ -48,11 +48,12 @@ Here is a detailed list of controls available:
 * `Click` on the grey timeline bar (bottom) - jump to that timepoint
 * `c` - Flip between colormap-mode and traces-mode
 * `Scroll up/down` - advance forward/backward in time
-* `Ctrl` + `Scroll up/down` - make the data view contain fewer/more channels of data
+* `Ctrl` + `Scroll up/down` - Colormap mode: make the data view contain fewer/more channels of data. Traces mode: Slide up/down the probe in the y-dimension.
 * `Shift` + `Scroll up/down` - zoom in/out in time
-* `Alt` + `Scroll up/down` - change the data scaling. In colormap mode, this means the color scale. In traces mode, it means the height/y-axis scaling. 
-* `1`/`2`/`3`/`4` - In colormap mode, flip back and forth between raw/filtered/predicted/residual datasets. In traces mode, each number toggles one of these datasets. 
-
+* `Alt` + `Scroll up/down` - change the data scaling. In colormap mode, this means the color scale. In traces mode, it means the height/y-axis scaling. NOTE: after using this control, you may have to click on the plot or click somewhere in the figure window to enable other hotkeys (alt removes focus). 
+* `1`/`2`/`3`/`4` - Colormap mode: flip back and forth between raw/filtered/predicted/residual datasets. Traces mode: each number toggles one of these datasets. 
+* `Up` or `Down arrow` - In traces mode, add or remove visualized channels. Similar to `Ctrl-Scroll` in Colormap mode. 
+* `Right-click` - toggle whether the nearest channel is enabled/disabled for analysis. In traces mode, it will turn grey and you can re-enable it the same way. In colormap mode, it will disappear so if you want to re-enable it, you will need to do so in Probe View or switch to traces mode. 
 
 #### for Probe View (middle)
 * `Click` - select channels to view that are nearest to where you click
@@ -62,12 +63,16 @@ Here is a detailed list of controls available:
 ***
 ### 4. Running kilosort
 
-Click "Run all" in the bottom left. Note that while it is running, the gui will mostly be un-responsive. You will get status messages in the log box, and more detailed messages at the command window. Figures may appear. 
+Click "Run all" in the bottom left. Note that while it is running, the gui will mostly be un-responsive. You will get status messages in the log box, and more detailed messages at the command window. Figures will appear as it works. 
 
 ***
 ### 5. Troubleshooting
 
 #### I can't see spikes in the data view, or something looks funny about what I see. 
+* Make sure your data file is the correct type (see below). 
+* Make sure you have the correct number of channels set. This is the number of rows in the data file, NOT necessarily the number of sites on your probe or the number of number of channels you want to analyze. If there appear to be diagonal bands in the data, this is a likely sign of incorrect channel number.
+* If the traces look flat or the image blank, try increasing the scaling (`Alt`+`Scroll up`).
+* If the traces look empty or just look like noise, try jumping around to different parts of the file (click timeline at the bottom) or zooming out in time (`Shift`+`Scroll down`). 
 
 #### My data file is of type XX. Can I use it? 
 
