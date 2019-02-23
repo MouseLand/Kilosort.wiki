@@ -34,7 +34,7 @@ You will probably need to set the Number of Channels and the Channel Map. If the
 
 The Probe View (middle) shows the layout of your probe as specified in the channel map. Green/yellow channels are ones selected currently for viewing in the Data View. Blue/red channels are not currently visible in Data View. Yellow/Red channels are excluded from analysis, and do not appear in Data View. 
 
-The Data View shows the data from your file as kilosort will see it. If you can't see spikes, there's a problem! See troubleshooting. 
+The Data View shows the data from your file as kilosort will see it. If you can't see spikes, there's a problem! Try moving around the dataset or re-scaling with controls below, or see troubleshooting. 
 
 In colormap-mode, the Data View has an image showing channels (y-axis) by time (x-axis) voltage values. In this mode, only one of the available datasets (raw, filtered, prediction, residual) can be seen at a time. Channels not selected for analysis (yellow on Probe View) are not displayed.
 
@@ -66,6 +66,8 @@ Here is a detailed list of controls available:
 
 ***
 ### 4. Running kilosort
+
+Before running, note that you can manually remove bad channels by right clicking them in either probe view or data view. 
 
 Click "Run all" in the bottom left. Note that while it is running, the gui will mostly be un-responsive. You will get status messages in the log box, and more detailed messages at the command window. Figures will appear as it works. 
 
