@@ -1,5 +1,3 @@
-### How Kilosort2 works ###
-
 There is currently no preprint or paper for Kilosort2, so this wiki entry has the most detailed information currently about how Kilosort2 works. The pipeline is divided into four steps, which we explain separately.
 
 #### 1) Data preprocessing and channel selection.
