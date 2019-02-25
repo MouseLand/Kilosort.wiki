@@ -1,6 +1,6 @@
 This page will keep track of the major modifications to the pipeline.
 
-v0.3 (February 2019): first public release; includes more automation.
+**v0.3 (February 2019): first public release; includes more automation.**
 1. Removed a number of optimization steps that were judged ineffective. The spike amplitude variance is no longer empirically calculated, and is instead fixed and incorporated into the ops.lam parameter the way it is in Kilosort1. One of the two types of merging during the optimization was removed, because it was never used.
 2. Default ops.lam value changed to 10, due to the above. The ops.lam parameter is now equivalent to the corresponding parameter in Kilosort1.
 3. Several of the variables that accumulate during optimization (dWU, W, nsp) were switched from singles to doubles to lower the run-to-run variability. Some variability still exists, which we believe is due to numerical errors from using single variables on the GPU. This is unavoidable, since most GPUs have much faster processing of single-typed data, but should have minimal impact on the final results.  
@@ -13,10 +13,10 @@ v0.3 (February 2019): first public release; includes more automation.
 10. The Kilosort GUI was updated. The data views now use the actual time-varying templates used by Kilosort2. The adjustable parameters were restricted to Th, splitAUC and lam. The GUI now allows the creation of new probe geometries. A wiki was added to guide the GUI user.
 11. A new batch re-ordering algorithm was added (rastermap), to be tried if the default fails in some noticeable way.
 
-v0.2 (June 2018): first fully functional version, which fuses drift tracking with template matching.
+**v0.2 (June 2018): first fully functional version, which fuses drift tracking with template matching.**
 1. Used in original Stringer, Pachitariu et al, 2018b preprint.
 2. Ongoing testing by collaborators.
 
-v0.1 (April 2018): initial batch re-ordering algorithm and drift correction.
+**v0.1 (April 2018): initial batch re-ordering algorithm and drift correction.**
 1. This original version did not contain template matching, and the spikes were instead detected by threshold crossing.
 2. Used in original Stringer, Pachitariu et al, 2018a preprint.
