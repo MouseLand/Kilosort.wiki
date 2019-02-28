@@ -1,0 +1,1 @@
+Here we explain the mechanism by which Kilosort (1&2) find overlapping spikes. The method is often referred to as "template matching" or "matching pursuit". 
