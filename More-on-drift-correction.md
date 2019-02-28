@@ -1,0 +1,1 @@
+Here we get into the details of drift: what it looks like, how you can characterize for your own recordings, and how you can tell whether Kilosort2 fixes it. 
