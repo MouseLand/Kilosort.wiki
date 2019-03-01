@@ -6,4 +6,4 @@ Kilosort2 is an automated spike sorting algorithm. The main advantage of Kilosor
 
 The wiki pages go into more detail as to how these aims are achieved.
 
-Please refer to the readme page for installation info.
+Please refer to the [readme](https://github.com/MouseLand/Kilosort2) for installation info.
